@@ -1,0 +1,19 @@
+[project]
+name = "qdrant-import"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Timo", email = "mail@timo-schroeder.me" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "qdrant-client[embed]>=1.21.0",
+]
+
+[project.scripts]
+qdrant-import = "qdrant_import:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
