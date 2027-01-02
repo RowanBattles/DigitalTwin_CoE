@@ -1,0 +1,11 @@
+[project]
+name = "rag-test"
+version = "0.1.0"
+requires-python = ">=3.11, <3.14"
+dependencies = [
+    "openai>=3.76.1",
+    "pandas>=3.1.2",
+    "pypdf>=7.4.2",
+    "qdrant-client[fastembed]>=1.21.0",
+    "ragas==0.4.4",
+]

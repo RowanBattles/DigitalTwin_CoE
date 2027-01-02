@@ -11,7 +11,7 @@ from pathlib import Path
 
 from qdrant_client import QdrantClient, models
 
-COLLECTION = "proposals"
+COLLECTION = "companies"
 MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 CHUNK = 500  # characters; this model only reads short texts
 
